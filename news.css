@@ -1,0 +1,312 @@
+body{
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+.top{
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    padding: 30px;
+    z-index: 10;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.brand{
+    background-color: #eef0ea;
+    padding: 14px 24px;
+    border-radius: 30px;
+    font-style: italic;
+    font-size: 20px;
+    text-decoration: none;
+    color: #4600FF;
+}
+
+.right{
+    display: flex;
+    gap: 14px;
+    align-items: center;
+}
+
+.nav{
+    background-color:#eef0ea;
+    padding: 18px 38px;
+    border-radius: 30px;
+    font-size: 19px;    
+}
+
+.nav a{
+    margin: 0 15px;
+    color: #4600FF;
+    text-decoration: none;
+}
+
+.donate{
+    background-color: #4600FF;
+    color: white;
+    text-decoration: none;
+    padding: 20px 50px;
+    border-radius: 30px;
+    font-size: 19px;
+}
+
+.intro{
+    min-height: 100vh;
+    padding: 130px 40px 40px 40px;
+    box-sizing: border-box;
+    background-color: #f4f6ee;
+}
+h1{
+    font-size: 90px;
+    color: #4600FF;
+}
+
+.mini-text{
+    color: #4600FF;
+    text-decoration: none;
+}
+
+
+.trail {
+  padding: 100px 60px;
+  color: #4600FF;
+  text-align: center;
+}
+
+.trail-row {
+  display: flex;
+  gap: 15px;
+  text-align: left;
+}
+
+.trail-post {
+  flex: 1;
+  background-color: white;
+  border-radius: 15px;
+  overflow: hidden;
+}
+
+.trail-photo {
+  display: block;
+  width: 100%;
+  height: 350px;
+  object-fit: cover;
+}
+
+.trail-text {
+  padding: 30px;
+}
+
+.trail-date {
+  font-size: 13px;
+  margin: 0 0 25px 0;
+}
+
+.trail-title {
+  display: block;
+  font-family: Georgia, serif;
+  font-size: 24px;
+  margin-bottom: 20px;
+  text-decoration: none;
+}
+
+.trail-title:hover {
+  text-decoration: underline;
+}
+
+.trail-subtitle {
+  font-size: 16px;
+  margin: 0;
+}
+
+.read{
+    margin-left: 15px;
+}
+
+
+.site-footer {
+  background: #f4f6ee;
+  color: #4600FF;
+  padding: 40px 60px;
+  min-height: 500px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.footer-top {
+  display: flex;
+  justify-content: space-between;
+}
+
+.footer-brand {
+  font-style: italic;
+  font-size: 20px;
+}
+
+.footer-address {
+  margin: 0;
+  text-align: right;
+  font-size: 15px;
+}
+
+.footer-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+}
+
+.footer-column {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+.footer-donate {
+  background: #4600FF;
+  color: white;
+  padding: 14px 40px;
+  border-radius: 30px;
+  text-align: center;
+}
+
+.footer-social {
+  display: flex;
+  gap: 40px;
+}
+
+.footer-social a {
+  text-decoration: underline;
+}
+
+.footer-links {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 15px;
+}
+
+.footer-links a:hover {
+  text-decoration: underline;
+}
+
+.footer-copy {
+  margin: 0;
+  font-size: 15px;
+  text-align: right;
+}
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(60px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.footer-links, .footer-brand, .footer-address, .footer-donate, .footer-social, .footer-copy{
+    animation: rise 1s;
+}
+
+.heart{
+    text-align: right;
+    margin-top: 30px;
+    border-top: 1px dotted #4600FF;
+}
+
+#toggle,
+.menu-button{
+    display: none;
+}
+
+a{
+  color: #4600FF;
+}
+
+.site-footer a{
+  text-decoration: none;
+}
+
+@media (max-width: 900px){
+  
+  .donate {
+    padding: 10px 18px;
+    font-size: 14px;
+  }
+
+  .brand {
+    font-size: 14px;
+    padding: 10px 14px;
+  }
+
+    .trail {
+    padding: 60px 30px;
+  }
+
+  .trail-row {
+    flex-direction: column;
+  }
+
+    .site-footer {
+    padding: 30px;
+    gap: 40px;
+  }
+
+  .footer-top {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .footer-address {
+    text-align: left;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 30px;
+  }
+
+  .footer-copy {
+    text-align: left;
+  }
+  .menu-button {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 44px;
+    height: 44px;
+    background-color: #eef0ea;
+    border-radius: 50%;
+    cursor: pointer;
+  }
+
+  .menu-button svg {
+    fill: #4600FF;
+  }
+
+  .nav {
+    display: none;
+    position: absolute;
+    top: 100%;
+    right: 15px;
+    flex-direction: column;
+    gap: 18px;
+    padding: 25px 35px;
+    border-radius: 20px;
+    font-size: 18px;
+  }
+
+  .nav a {
+    margin: 0;
+  }
+
+  #toggle:checked ~ .nav {
+    display: flex;
+  }
+}
